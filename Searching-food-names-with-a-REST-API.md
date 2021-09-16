@@ -1,0 +1,1 @@
+When a food name is entered into the Dashboard screen, it is stored in the variable "data", which is then concatenated with the api and the api key. Our program then fetches the food information from this concatenated address.
